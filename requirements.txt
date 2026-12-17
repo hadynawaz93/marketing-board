@@ -1,8 +1,9 @@
-streamlit
+streamlit>=1.46
 pandas
+numpy
 plotly
 altair
 holoviews
 bokeh
 openpyxl
-# openai   <- seulement pour le mode GPT du chatbot (clé API nécessaire)
+openai

@@ -1,0 +1,5 @@
+# Ne jamais publier la clé API ni les fichiers temporaires
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/

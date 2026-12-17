@@ -17,6 +17,10 @@ ACCENT = "#00B4FF"                                # cyan électrique
 NUIT = "#050F24"                                  # bleu nuit (barre latérale, bandeaux)
 BLEUS = [BLEU, BLEU_MOYEN, "#5B9BD5", BLEU_CLAIR, "#BDD7EE", "#DEEBF7"]
 
+# Informations du cours (affichées dans le menu, l'accueil et le pied de page)
+MODULE = "LLMs & IA au service du marketing"
+ENSEIGNANT = "Mano Joseph Mathew"
+
 # Conversion dollars -> euros (taux moyen d'octobre 2026, Banque de France : 1 € = 1,1202 $)
 TAUX_USD_EUR = 1 / 1.1202
 

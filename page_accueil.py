@@ -15,8 +15,15 @@ def aller_a(page):
 
 def afficher():
     """Affiche la page Accueil."""
-    bandeau("Bienvenue 👋",
-            "Portfolio data de <b>Hady Nawaz</b> · Licence Data Marketing & IA · Efrei Paris")
+    # En-tête : logo Efrei à gauche, bandeau de bienvenue à droite
+    col_logo, col_titre = st.columns([1.3, 4.7], vertical_alignment="center")
+    with col_logo:
+        logo = image_html("logo_efrei.png").replace("<img", "<img style='width:100%'")
+        st.markdown(f'<div class="logo-menu" style="width:100%">{logo}</div>', unsafe_allow_html=True)
+    with col_titre:
+        bandeau("Bienvenue 👋",
+                f"Portfolio data de <b>Hady Nawaz</b> · Licence Data Marketing & IA · Efrei Paris<br>"
+                f"📚 Module : <b>{MODULE}</b> · 👨‍🏫 Enseignant : <b>{ENSEIGNANT}</b>")
 
     st.write("Cette application réunit **mon analyse marketing d'un vrai dataset clients** (iFood), "
              "les **stratégies** que j'en tire, **mon CV** et **Echo**, un chatbot qui répond à vos questions "

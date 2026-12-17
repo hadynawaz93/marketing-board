@@ -1,0 +1,3 @@
+[theme]
+# Force le thème clair (sinon, en mode sombre, certains textes deviennent illisibles)
+base = "light"
