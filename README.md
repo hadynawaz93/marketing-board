@@ -3,7 +3,7 @@ Licence Data Marketing & IA — Efrei Paris
 
 **Module :** LLMs & IA au service du marketing · **Enseignant :** Mano Joseph Mathew
 
-🔗 **Application en ligne :** LIEN_STREAMLIT_A_AJOUTER
+🔗 **Application en ligne :** https://hady-marketing-board.streamlit.app
 🔗 **Code sur GitHub :** https://github.com/hadynawaz93/marketing-board
 
 ## Ce que fait l'application
