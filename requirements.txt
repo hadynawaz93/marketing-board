@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+altair
+holoviews
+bokeh
+openpyxl
+# openai   <- seulement pour le mode GPT du chatbot (clé API nécessaire)
